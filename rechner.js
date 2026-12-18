@@ -29,7 +29,27 @@
     var w=[]; if(y.cap>0&&y.kwh/y.cap>.35)w.push(T.w1); if(y.p<0)w.push(T.w2);
     $('warn').hidden=!w.length; $('warn').textContent=w.join(' ');
   }
-  ids.forEach(function(id){$(id).addEventListener('input',render);});
+  ids.forEach(function(id){$(id).addEventListener('input',function(){render();mark('');});});
+  var P={markt:{lp:2,kw:150,vg:8,kwhv:30,tage:310,wachs:10},auto:{lp:2,kw:150,vg:5,kwhv:35,tage:300,wachs:10},log:{lp:2,kw:150,vg:6,kwhv:60,tage:300,wachs:10},
+    taxi:{lp:2,kw:150,vg:12,kwhv:25,tage:360,wachs:10},hotel:{lp:2,kw:150,vg:4,kwhv:40,tage:360,wachs:10},fit:{lp:2,kw:150,vg:6,kwhv:30,tage:360,wachs:10}};
+  var pills=document.querySelectorAll('[data-preset]');
+  function mark(k){pills.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-preset')===k?'true':'false');});}
+  function apply(o){Object.keys(o).forEach(function(k){if($(k))$(k).value=o[k];});render();}
+  pills.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-preset');apply(P[k]);mark(k);});});
+  try{var h=sessionStorage.getItem('emscher_rechner');if(h){h=JSON.parse(h);sessionStorage.removeItem('emscher_rechner');var pk=h.preset;delete h.preset;apply(h);mark(P[pk]?pk:'');}}catch(e){}
+  var ta=$('toAnfrage'),pr=$('doPrint');
+  if(pr)pr.addEventListener('click',function(){window.print();});
+  if(ta)ta.addEventListener('click',function(){
+    var y=yr(0),L=en?['Number of charge points','Power per charge point','Sessions per day per charge point','kWh per session','Operating days','Growth','Selling price','Electricity purchase','GHG revenue','Losses','Billing/roaming','Running costs','Investment','Subsidy']
+      :['Ladepunkte','Leistung je Ladepunkt (kW)','Ladevorgänge je Ladepunkt/Tag','kWh je Vorgang','Betriebstage','Wachstum (%/Jahr)','Verkaufspreis (€/kWh brutto)','Strombezug (€/kWh netto)','THG-Erlös (€/kWh)','Ladeverluste (%)','Abrechnung/Roaming (%)','Laufende Kosten (€/Jahr)','Investition (€ netto)','Förderung (€)'];
+    var t=(en?'Please check my calculation and send me a site assessment.':'Bitte prüfen Sie meine Rechnung und erstellen Sie mir eine Standortbewertung.')+'\n\n'+
+      ids.map(function(id,i){return '– '+L[i]+': '+($(id).value||'–');}).join('\n')+'\n\n'+
+      (en?'Result: profit year 1 ':'Ergebnis: Gewinn im 1. Jahr ')+$('gewinn').textContent+', '+num.format(y.kwh)+' kWh/'+(en?'year':'Jahr')+', '+(en?'payback ':'Amortisation ')+$('amort').textContent+'\n\n'+(en?'Site address: ':'Adresse des Standorts: ');
+    var d={thema:en?'Free site assessment':'Kostenlose Standortbewertung',nachricht:t};
+    var f=document.getElementById('kontaktform');
+    if(f&&window.EMSCHER){f.elements.nachricht.value='';EMSCHER.fill(d);f.scrollIntoView({behavior:'smooth'});f.elements.name.focus({preventScroll:true});}
+    else{try{sessionStorage.setItem('emscher_anfrage',JSON.stringify(d));}catch(e){}location.href='index.html#kontakt';}
+  });
   var base='';
   fetch(base+'emscher-marktdaten.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
     if(typeof d.thg_eur_kwh==='number'){$('thg').value=d.thg_eur_kwh;$('thgStand').textContent=T.stand+new Date(d.stand).toLocaleDateString(loc);render();}

@@ -3,21 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emscher Energietechnik – Website</title>
-<meta name="description" content="Schnellladen mit Speicher, Wärmepumpen, Kälte- und Klimatechnik aus Gelsenkirchen – geplant, installiert und gewartet. Mit öffentlichen Ladepunkten zusätzlich verdienen.">
+<title>Schnellladen mit Speicher, Wärmepumpen &amp; Kältetechnik | Emscher Energietechnik Gelsenkirchen</title>
+<meta name="description" content="XCharge GridLink direkt vom Distributor: Schnellladen ohne Netzausbau, dazu Wärmepumpen, Kälte- und Klimatechnik aus einer Hand. Kostenlose Standortbewertung – aus Gelsenkirchen für ganz Europa.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<meta name="theme-color" content="#0E2A47">
+<link rel="canonical" href="https://www.emscher-energietechnik.de/">
+<link rel="alternate" hreflang="de" href="https://www.emscher-energietechnik.de/">
+<link rel="alternate" hreflang="en" href="https://www.emscher-energietechnik.de/en.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.emscher-energietechnik.de/">
+<meta property="og:title" content="Schnellladen mit Speicher, Wärmepumpen &amp; Kältetechnik | Emscher Energietechnik Gelsenkirchen">
+<meta property="og:description" content="XCharge GridLink direkt vom Distributor: Schnellladen ohne Netzausbau, dazu Wärmepumpen, Kälte- und Klimatechnik aus einer Hand. Kostenlose Standortbewertung – aus Gelsenkirchen für ganz Europa.">
+<meta property="og:image" content="https://www.emscher-energietechnik.de/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Emscher Energietechnik", "legalName": "Emscher Energietechnik UG (haftungsbeschränkt)", "url": "https://www.emscher-energietechnik.de/", "logo": "https://www.emscher-energietechnik.de/logo.svg", "image": "https://www.emscher-energietechnik.de/og-image.png", "telephone": "+49 178 6612318", "email": "info@emscher-energietechnik.de", "address": {"@type": "PostalAddress", "streetAddress": "Horster Straße 27", "postalCode": "45897", "addressLocality": "Gelsenkirchen", "addressCountry": "DE"}, "founder": {"@type": "Person", "name": "Mike Scholz"}, "areaServed": ["DE", "EU"], "knowsAbout": ["Schnellladen mit Batteriespeicher", "XCharge GridLink", "Wärmepumpen", "Kältetechnik", "Klimatechnik", "Photovoltaik", "THG-Quote"]}</script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html"><img src="logo.svg" alt="" width="44" height="44"><span><b>Emscher</b><small>ENERGIETECHNIK</small></span></a>
-<nav class="main" aria-label="Hauptnavigation">
-<a href="index.html#leistungen">Leistungen</a>
-<a href="gridlink.html">GridLink &amp; Ertragsrechner</a>
-<a href="index.html#pakete">Rundum-sorglos</a>
-<a href="index.html#service">Service</a>
-<a href="index.html#ueber">Über uns</a>
+<button class="navtgl" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+<nav class="main" id="hauptnav" aria-label="Hauptnavigation">
+<a href="index.html#leistungen">Leistungen</a><a href="gridlink.html">GridLink &amp; Rechner</a><a href="standort-check.html">Standort-Check</a><a href="index.html#pakete">Pakete</a><a href="index.html#partner">Partner</a><a href="index.html#ueber">Über uns</a>
 <a class="btn" href="index.html#kontakt">Beratung anfragen</a>
 <span class="lang"><b>DE</b> | <a href="en.html" hreflang="en" lang="en">EN</a></span>
 </nav>
@@ -29,56 +40,129 @@
 <p class="kicker">ENERGIETECHNIK AUS DEM RUHRGEBIET – FÜR GANZ EUROPA</p>
 <h1>Laden. Heizen. Kühlen.<br><em>Verdienen.</em></h1>
 <p class="lead">Schnellladen mit integriertem Speicher, Wärmepumpen, Kälte- und Klimatechnik aus einer Hand – geplant, installiert und gewartet. Und mit öffentlichen Ladepunkten verdienen Sie zusätzlich an jeder Kilowattstunde.</p>
-<div class="cta"><a class="btn go" href="#kontakt">Kostenlose Erstberatung</a><a class="btn ghost light" href="gridlink.html#rechner">Ertrag berechnen</a></div>
+<div class="cta"><a class="btn go" href="standort-check.html">Standort in 2 Minuten prüfen</a><a class="btn ghost light" href="gridlink.html#rechner">Ertrag berechnen</a></div>
+<p style="margin-top:22px"><span class="badge">Kostenlose Standortbewertung</span></p>
 </div>
-<div class="pic"><div class="ph brand"><img src="logo.svg" alt="Emscher Energietechnik" style="width:70%;max-width:260px;height:auto"></div></div>
+<div class="pic"><svg class="flowart" viewBox="0 0 440 420" role="img" aria-label="Energiefluss: Sonne und Netz laden den Speicher, der Speicher lädt das Auto" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="440" height="420" rx="18" fill="#173A5E"/>
+<g class="sun" stroke="#F2C14E" stroke-width="4" stroke-linecap="round"><line x1="62" y1="38" x2="62" y2="28" transform="rotate(0 62 70)"/><line x1="62" y1="38" x2="62" y2="28" transform="rotate(45 62 70)"/><line x1="62" y1="38" x2="62" y2="28" transform="rotate(90 62 70)"/><line x1="62" y1="38" x2="62" y2="28" transform="rotate(135 62 70)"/><line x1="62" y1="38" x2="62" y2="28" transform="rotate(180 62 70)"/><line x1="62" y1="38" x2="62" y2="28" transform="rotate(225 62 70)"/><line x1="62" y1="38" x2="62" y2="28" transform="rotate(270 62 70)"/><line x1="62" y1="38" x2="62" y2="28" transform="rotate(315 62 70)"/></g>
+<circle cx="62" cy="70" r="22" fill="#F2C14E"/>
+<text class="lbl" x="62" y="124" text-anchor="middle">Sonne</text>
+<g fill="none" stroke="#C3D0DE" stroke-width="3" stroke-linejoin="round"><path d="M378 32 L360 108 M378 32 L396 108 M366 80 H390 M370 58 H386 M352 44 H404"/></g>
+<text class="lbl" x="378" y="124" text-anchor="middle">Netz</text>
+<path class="pipe" d="M86 72 C150 72 170 110 196 150"/>
+<path class="dash" stroke="#F2C14E" d="M86 72 C150 72 170 110 196 150"/>
+<path class="pipe" d="M356 72 C290 72 270 110 244 150"/>
+<path class="dash" stroke="#8FD9B3" d="M356 72 C290 72 270 110 244 150"/>
+<rect x="180" y="146" width="80" height="182" rx="12" fill="#0E2A47" stroke="#5E7A99" stroke-width="2"/>
+<rect x="194" y="160" width="52" height="16" rx="3" fill="#1A6FAE" class="glow"/>
+<rect class="cell c1" x="196" y="286" width="48" height="18" rx="3" fill="#2FA36B"/><rect class="cell c2" x="196" y="262" width="48" height="18" rx="3" fill="#2FA36B"/><rect class="cell c3" x="196" y="238" width="48" height="18" rx="3" fill="#2FA36B"/><rect class="cell c4" x="196" y="214" width="48" height="18" rx="3" fill="#2FA36B"/><rect class="cell c5" x="196" y="190" width="48" height="18" rx="3" fill="#2FA36B"/>
+<text class="lblb" x="220" y="356" text-anchor="middle">Speicher</text>
+<path class="pipe" d="M260 300 C300 300 300 330 318 336"/>
+<path class="dash" stroke="#5FD39A" d="M260 300 C300 300 300 330 318 336"/>
+<g transform="translate(300 318)"><path d="M10 34 L18 16 Q22 8 32 8 H74 Q84 8 90 16 L102 30 Q116 32 118 42 V54 H6 V42 Q6 36 10 34 Z" fill="#E4EBF2"/><path d="M26 16 H52 V30 H18 Z M58 16 H76 Q82 16 86 22 L92 30 H58 Z" fill="#173A5E"/><circle cx="30" cy="56" r="10" fill="#0E2A47" stroke="#E4EBF2" stroke-width="4"/><circle cx="94" cy="56" r="10" fill="#0E2A47" stroke="#E4EBF2" stroke-width="4"/></g>
+<text class="lbl" x="362" y="404" text-anchor="middle">Schnellladen</text>
+</svg></div>
 </div></section>
-<div class="trust"><div class="wrap"><span>Distributor XCharge GridLink</span><span>Großer Kälteschein · Kategorie I</span><span>Über 25 Jahre Elektro- und Energietechnik</span><span>Sitz in Gelsenkirchen</span></div></div>
+<div class="trust"><div class="wrap"><span>Distributor XCharge GridLink</span><span>Großer Kälteschein · Kategorie I</span><span>Über 25 Jahre Elektro- und Energietechnik</span><span>Installation und Service bundesweit</span></div></div>
 
-<section class="sec" id="leistungen"><div class="wrap">
+<section class="sec" id="warum"><div class="wrap">
+<p class="kicker">WARUM EMSCHER</p>
+<h2>Sechs Gründe, mit uns zu planen</h2>
+<div class="usp">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h13M12 6l6 6-6 6"/><path d="M21 4v16"/></svg></div><div><h3>Direkt vom Distributor</h3><p>Den XCharge GridLink beziehen Sie bei uns ohne Zwischenhändler – mit direktem Draht zur Technik des Herstellers.</p></div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><div><h3>Laden, Wärme und Kälte aus einer Hand</h3><p>Energieelektroniker mit großem Kälteschein: Ladepunkt, Wärmepumpe, Kälte- und Klimaanlage plant und betreut bei uns ein Team.</p></div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><h3>Kostenlose Standortbewertung</h3><p>Erste Einschätzung zu Ihrem Standort ohne Kosten. Die ausführliche Standortanalyse kostet 490 € netto, liegt in der Regel nach 2 Werktagen vor und wird beim Kauf voll angerechnet.</p></div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h6"/></svg></div><div><h3>Ohne teuren Netzausbau</h3><p>Der Speicher puffert die Leistung. Meist reicht Ihr vorhandener Anschluss – ohne neuen Trafo. Die Anmeldung beim Netzbetreiber übernehmen wir.</p></div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10z"/><path d="M9 20v-6h6v6"/></svg></div><div><h3>Kaufen, finanzieren oder Fläche stellen</h3><p>Kauf, Mietkauf oder Leasing – oder das Betreibermodell: Ein Investor finanziert und betreibt, Sie stellen nur die Fläche.</p></div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div><div><h3>Bundesweit vor Ort</h3><p>Installation und Service über geschulte, zertifizierte Partnerbetriebe in ganz Deutschland. Einen GridLink zum Anfassen gibt es in Gelsenkirchen.</p></div></div>
+</div>
+</div></section>
+
+<section class="sec alt" id="leistungen"><div class="wrap">
 <h2>Unsere Leistungen</h2>
-<p class="lead">Für Verbrauchermärkte, Autohäuser, Speditionen, Gewerbe und Eigenheime – alles aus einer Hand.</p>
+<p class="lead">Für Verbrauchermärkte, Autohäuser, Speditionen, Taxi- und Flottenbetreiber, Gewerbe und Eigenheime – alles aus einer Hand.</p>
 <div class="grid">
 <div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 L4 14 h7 l-1 8 9-12 h-7 z"/></svg><h3>Schnellladen mit Speicher</h3><p>XCharge GridLink: DC-Schnelllader mit integriertem Batteriespeicher – schnell laden auch dort, wo der Netzanschluss knapp ist. Eichrechtszertifiziert für öffentliches Laden.</p><a class="more" href="gridlink.html">Mehr zum GridLink</a></div>
-<div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C25A1C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 10 C10 6 12 4 15 4"/><path d="M13.7 13 C17.6 13.4 18.9 15.8 17.5 18.4"/><path d="M10.3 13 C8 16 5.5 16 4.2 13.4"/></svg><h3>Wärmepumpe &amp; elephantOne</h3><p>Wärmepumpen sauber ausgelegt nach Heizlast – inklusive elephantOne, dem Außengerät mit Wärmepumpe und Batteriespeicher in einem.</p></div>
-<div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1A6FAE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 V22"/><path d="M3.3 7 L20.7 17"/><path d="M3.3 17 L20.7 7"/><path d="M9 4 L12 6 L15 4"/><path d="M9 20 L12 18 L15 20"/></svg><h3>Kälte &amp; Klima</h3><p>Kälteanlagen und Klimageräte für Gewerbe, Handel und Zuhause – fachgerecht geplant und installiert mit großem Kälteschein.</p></div>
-<div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2V4M12 20V22M2 12H4M20 12H22M4.9 4.9L6.3 6.3M17.7 17.7L19.1 19.1M4.9 19.1L6.3 17.7M17.7 6.3L19.1 4.9"/></svg><h3>PV &amp; Speicher</h3><p>Photovoltaik passend zu Wärmepumpe, Ladepunkt und Verbrauch geplant – auch direkt am GridLink, damit der Solarstrom ins Auto geht.</p></div>
+<div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C25A1C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 10 C10 6 12 4 15 4"/><path d="M13.7 13 C17.6 13.4 18.9 15.8 17.5 18.4"/><path d="M10.3 13 C8 16 5.5 16 4.2 13.4"/></svg><h3>Wärmepumpe &amp; elephantOne</h3><p>Wärmepumpen sauber ausgelegt nach Heizlast – inklusive elephantOne, dem Außengerät mit Wärmepumpe und Batteriespeicher in einem.</p><a class="more" href="#kontakt" data-thema="Wärmepumpe / elephantOne">Heizlast prüfen lassen</a></div>
+<div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1A6FAE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 V22"/><path d="M3.3 7 L20.7 17"/><path d="M3.3 17 L20.7 7"/><path d="M9 4 L12 6 L15 4"/><path d="M9 20 L12 18 L15 20"/></svg><h3>Kälte &amp; Klima</h3><p>Kälteanlagen und Klimageräte für Gewerbe, Handel und Zuhause – fachgerecht geplant und installiert mit großem Kälteschein.</p><a class="more" href="#kontakt" data-thema="Kälte &amp; Klima">Anlage anfragen</a></div>
+<div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2V4M12 20V22M2 12H4M20 12H22M4.9 4.9L6.3 6.3M17.7 17.7L19.1 19.1M4.9 19.1L6.3 17.7M17.7 6.3L19.1 4.9"/></svg><h3>PV &amp; Speicher</h3><p>Photovoltaik passend zu Wärmepumpe, Ladepunkt und Verbrauch geplant – auch direkt am GridLink, damit der Solarstrom ohne Umweg ins Auto geht.</p><a class="more" href="#kontakt" data-thema="PV &amp; Speicher">PV planen lassen</a></div>
 </div></div></section>
 
-<section class="sec alt" id="verdienen"><div class="wrap">
+<section class="sec" id="verdienen"><div class="wrap">
 <p class="kicker">ÖFFENTLICHES LADEN</p>
 <h2>Ihr Parkplatz wird zur Einnahmequelle</h2>
 <p class="lead">Ein öffentlicher Ladepunkt bringt Kunden auf Ihr Gelände, Erlöse aus jeder Ladung und zusätzlich Geld aus der THG-Quote.</p>
 <div class="grid">
-<div class="card step"><b class="n">1</b><h3>Standort prüfen</h3><p>Wir analysieren Netzanschluss, Verkehr und Lage und zeigen, welche Ladeleistung sich bei Ihnen lohnt.</p></div>
+<div class="card step"><b class="n">1</b><h3>Standort prüfen</h3><p>Starten Sie mit unserem Standort-Check. Danach bewerten wir Netzanschluss, Verkehr und Lage – kostenlos.</p></div>
 <div class="card step"><b class="n">2</b><h3>Ladepunkt installieren</h3><p>Eichrechtszertifizierte Schnelllader, angemeldet und abrechnungsfähig – ohne teuren Netzausbau dank Speicher.</p></div>
-<div class="card step"><b class="n">3</b><h3>Doppelt verdienen</h3><p>Ladeerlöse pro Kilowattstunde plus jährliche Einnahmen aus der THG-Quote für den geladenen Strom.</p></div>
+<div class="card step"><b class="n">3</b><h3>Doppelt verdienen</h3><p>Ladeerlöse pro Kilowattstunde plus Einnahmen aus der THG-Quote – für direkt geladenen Solarstrom sogar mit höherem Erlös.</p></div>
 </div>
-<div class="band"><div style="flex:1 1 420px;min-width:0"><h3>Was bringt ein Ladepunkt an Ihrem Standort?</h3><p>Rechnen Sie es mit unserem Ertragsrechner selbst nach – in zwei Minuten.</p></div><a class="btn go" href="gridlink.html#rechner">Zum Ertragsrechner</a></div>
+<div class="band"><div style="flex:1 1 420px;min-width:0"><h3>Was bringt ein Ladepunkt an Ihrem Standort?</h3><p>Zwei Werkzeuge, zwei Minuten: erst den Standort einschätzen, dann den Ertrag durchrechnen.</p></div><div class="cta" style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn go" href="standort-check.html">Standort-Check</a><a class="btn ghost light" href="gridlink.html#rechner">Ertragsrechner</a></div></div>
 </div></section>
+
+<section class="sec alt" id="betreibermodell"><div class="wrap">
+<p class="kicker">BETREIBERMODELL</p>
+<h2>Selbst investieren – oder nur die Fläche stellen</h2>
+<p class="lead">Sie entscheiden, wie viel Sie selbst übernehmen. Beide Wege planen und betreuen wir komplett.</p>
+<div class="two">
+<div class="card"><h3>Selbst betreiben</h3><p>Sie kaufen den Ladepunkt und behalten Ladeerlöse und THG-Quote.</p><ul><li>Kauf, Mietkauf oder Leasing</li><li>Finanzierung über KfW-Programme prüfen wir mit Ihnen</li><li>Abrechnung, Roaming und THG-Vermarktung organisieren wir</li></ul></div>
+<div class="card dark"><h3>Fläche bereitstellen</h3><p>Ein Investor kauft und betreibt den Ladepunkt auf Ihrem Gelände – ohne Investition für Sie.</p><ul><li>Kein Kapitaleinsatz, kein Betriebsrisiko</li><li>Mehr Kundschaft und Aufenthaltszeit auf Ihrem Gelände</li><li>Konditionen individuell nach Standort</li></ul></div>
+</div>
+<p style="margin-top:28px"><a class="btn go" href="#kontakt" data-thema="Betreibermodell / Fläche bereitstellen">Fläche anbieten</a></p>
+</div></section>
+
 <section class="sec" id="pakete"><div class="wrap">
 <h2>Rundum sorglos zum öffentlichen Ladepunkt</h2>
 <p class="lead">Sie stellen den Platz, wir kümmern uns um den Rest: Technik, Anmeldungen bei Netzbetreiber und Behörden, Bezahlsystem, THG-Quote und Service.</p>
-<div class="grid"><div class="card paket"><h3 style="font-size:24px;font-weight:800">Start</h3><p>Für Betreiber, die den Betrieb selbst organisieren.</p><ul><li>Standortanalyse mit Ertragsprognose</li><li>Lieferung und Installation des GridLink</li><li>Anmeldung beim Netzbetreiber</li><li>Registrierung des Speichers im Marktstammdatenregister</li><li>Anzeige bei der Bundesnetzagentur</li></ul><p class="preis">Preis auf Anfrage</p></div><div class="card paket hl"><h3 style="font-size:24px;font-weight:800">Komplett</h3><p>Alles aus Start, dazu alles für den öffentlichen Ladebetrieb.</p><ul><li>EVSE-IDs und Betreiberkennung</li><li>Backend, Roaming und Ad-hoc-Bezahlseite</li><li>Kartenterminal und Preisaushang nach AFIR</li><li>Datenmeldung an die Mobilithek</li><li>Vermittlung der THG-Quote für Ihren Ladestrom</li></ul><p class="preis">Preis auf Anfrage</p></div><div class="card paket"><h3 style="font-size:24px;font-weight:800">Sorglos</h3><p>Alles aus Komplett, dazu laufende Betreuung.</p><ul><li>Wartungsvertrag mit regelmäßiger Prüfung</li><li>Fernüberwachung und Störungshotline</li><li>Jährliche THG-Abwicklung und Ertragsbericht</li><li>Anpassung an neue gesetzliche Vorgaben</li><li>Auf Wunsch: Betreibermodell ohne eigene Investition</li></ul><p class="preis">Preis auf Anfrage</p></div></div>
-<p style="margin-top:28px"><a class="btn go" href="#kontakt">Paket anfragen</a></p>
+<div class="grid"><div class="card paket"><h3 style="font-size:24px;font-weight:800">Start</h3><p>Für Betreiber, die den Betrieb selbst organisieren.</p><ul><li>Standortanalyse mit Ertragsprognose</li><li>Lieferung und Installation des GridLink</li><li>Anmeldung beim Netzbetreiber</li><li>Registrierung des Speichers im Marktstammdatenregister</li><li>Anzeige bei der Bundesnetzagentur</li></ul><p class="preis">Preis auf Anfrage</p></div><div class="card paket hl"><span class="badge" style="align-self:flex-start">Unsere Empfehlung</span><h3 style="font-size:24px;font-weight:800">Komplett</h3><p>Alles aus Start, dazu alles für den öffentlichen Ladebetrieb.</p><ul><li>EVSE-IDs und Betreiberkennung</li><li>Backend, Roaming und Ad-hoc-Bezahlseite</li><li>Kartenterminal und Preisaushang nach AFIR</li><li>Datenmeldung an die Mobilithek</li><li>Vermittlung der THG-Quote für Ihren Ladestrom</li></ul><p class="preis">Preis auf Anfrage</p></div><div class="card paket"><h3 style="font-size:24px;font-weight:800">Sorglos</h3><p>Alles aus Komplett, dazu laufende Betreuung.</p><ul><li>Wartungsvertrag mit regelmäßiger Prüfung</li><li>Fernüberwachung und Störungshotline</li><li>Jährliche THG-Abwicklung und Ertragsbericht</li><li>Anpassung an neue gesetzliche Vorgaben</li><li>Auf Wunsch: Betreibermodell ohne eigene Investition</li></ul><p class="preis">Preis auf Anfrage</p></div></div>
+<p class="note">Einstieg ohne Risiko: <a href="standort-check.html">kostenlose Standortbewertung</a>. Die ausführliche Standortanalyse (490 € netto) wird beim Kauf voll angerechnet.</p>
+<p style="margin-top:28px"><a class="btn go" href="#kontakt" data-thema="Rundum-sorglos-Paket">Paket anfragen</a></p>
 </div></section>
 
 <section class="sec alt" id="service"><div class="wrap split">
-<div class="main"><h2>Service, der dranbleibt</h2><p class="lead">Wartungsverträge für Ladeinfrastruktur, Wärmepumpen, Kälte- und Klimaanlagen. Regelmäßige Prüfung, Dichtheitskontrollen nach Vorschrift und schnelle Hilfe, wenn etwas klemmt.</p><p style="margin-top:26px"><a class="btn" href="#kontakt">Wartungsvertrag anfragen</a></p></div>
-<div class="side chips"><div>Ladestationen</div><div>Wärmepumpen</div><div>Kälteanlagen</div><div>Klimageräte</div></div>
+<div class="main"><h2>Service, der dranbleibt</h2><p class="lead">Wartungsverträge für Ladeinfrastruktur, Wärmepumpen, Kälte- und Klimaanlagen. Regelmäßige Prüfung, Dichtheitskontrollen nach Vorschrift und schnelle Hilfe, wenn etwas klemmt.</p><p style="margin-top:26px"><a class="btn" href="#kontakt" data-thema="Wartungsvertrag">Wartungsvertrag anfragen</a></p></div>
+<div class="side chips"><a href="#kontakt" data-thema="Wartungsvertrag">Ladestationen</a><a href="#kontakt" data-thema="Wartungsvertrag">Wärmepumpen</a><a href="#kontakt" data-thema="Wartungsvertrag">Kälteanlagen</a><a href="#kontakt" data-thema="Wartungsvertrag">Klimageräte</a></div>
 </div></section>
 
 <section class="sec" id="ueber"><div class="wrap split">
-<div class="side" style="display:flex;justify-content:center"><div class="ph brand light"><img src="logo.svg" alt="Emscher Energietechnik" style="width:70%;max-width:260px;height:auto"></div></div>
-<div class="main"><h2>Aus dem Ruhrgebiet. Für Europa.</h2><p class="lead">Hinter Emscher Energietechnik steht Mike Scholz: Energieelektroniker mit über 25 Jahren Berufserfahrung und großem Kälteschein. Wir verbinden Ladeinfrastruktur, Wärme und Kälte zu Lösungen, die sich für unsere Kunden rechnen – in Gelsenkirchen, im Ruhrgebiet und europaweit.</p></div>
+<div class="side" style="display:flex;justify-content:center"><div class="facts"><div><b>25+</b><span>Jahre Elektro- und Energietechnik</span></div><div><b>Kat. I</b><span>Großer Kälteschein</span></div><div><b>3 in 1</b><span>Laden, Wärme und Kälte</span></div><div><b>DE + EU</b><span>Gelsenkirchen, bundesweit, europaweit</span></div></div></div>
+<div class="main"><h2>Aus dem Ruhrgebiet. Für Europa.</h2><p class="lead">Hinter Emscher Energietechnik steht Mike Scholz: Energieelektroniker mit über 25 Jahren Berufserfahrung und großem Kälteschein. Wir verbinden Ladeinfrastruktur, Wärme und Kälte zu Lösungen, die sich für unsere Kunden rechnen – in Gelsenkirchen, im Ruhrgebiet und europaweit.</p><p style="margin-top:22px"><a class="btn ghost" href="#kontakt" data-thema="GridLink live erleben (Vorführung)">GridLink live erleben</a></p></div>
 </div></section>
-<section class="sec" id="kontakt"><div class="wrap split" style="align-items:flex-start">
+
+<section class="sec alt" id="faq"><div class="wrap">
+<p class="kicker">HÄUFIGE FRAGEN</p>
+<h2>Kurz beantwortet</h2>
+<div class="faq">
+<details><summary>Reicht mein Netzanschluss für einen Schnelllader?</summary><p>Oft ja. Der GridLink lädt seinen Speicher mit regelbarer Leistung aus dem vorhandenen Anschluss nach – beim Modell Air mit bis zu 44 kW, beim LQ mit bis zu 120 kW – und gibt die Energie mit hoher Leistung ans Fahrzeug ab. Ob es bei Ihnen passt, zeigt der <a href="standort-check.html">Standort-Check</a> in zwei Minuten.</p></details>
+<details><summary>Brauche ich eine Genehmigung?</summary><p>In der Regel ist keine Baugenehmigung nötig. Die Anmeldung beim Netzbetreiber, die Registrierung im Marktstammdatenregister und die Anzeige bei der Bundesnetzagentur übernehmen wir für Sie.</p></details>
+<details><summary>Wie verdiene ich an der THG-Quote?</summary><p>Betreiber öffentlich zugänglicher Ladepunkte können die eingesparten Treibhausgase aus dem geladenen Strom jährlich verkaufen. Den aktuellen Marktpreis finden Sie auf <a href="https://www.thgaktuell.de/ladestrom" target="_blank" rel="noopener">thgaktuell.de</a>. Für Solarstrom, der direkt ins Auto geht, ist ein höherer Erlös möglich. Die Vermarktung übernehmen wir.</p></details>
+<details><summary>Muss ich Kartenzahlung anbieten?</summary><p>Ja. Nach der EU-Verordnung AFIR müssen neue öffentliche Schnelllader ab 50 kW Ad-hoc-Zahlung mit Bank- oder Kreditkarte ermöglichen. Kartenterminal, Preisaushang und Bezahlseite sind im Paket „Komplett“ enthalten.</p></details>
+<details><summary>Was passiert bei einem Stromausfall?</summary><p>Der GridLink lädt aus seinem Speicher weiter. Ihre Kunden und Ihre Flotte bleiben mobil, solange Energie im Speicher ist.</p></details>
+<details><summary>Wie sicher ist der Batteriespeicher?</summary><p>Der GridLink nutzt Lithium-Eisenphosphat-Zellen (LFP) und ist unter anderem nach IEC 62619 und UL 9540A geprüft – mit Löschkonzept direkt im Batteriepack.</p></details>
+<details><summary>Lohnt sich eine Wärmepumpe auch im Altbau?</summary><p>Häufig ja – entscheidend ist die richtige Auslegung. Wir berechnen die Heizlast, prüfen Ihre Heizkörper auf die nötige Vorlauftemperatur und zeigen, welche Förderung aktuell möglich ist.</p></details>
+<details><summary>Übernehmen Sie Dichtheitskontrollen an Kälte- und Klimaanlagen?</summary><p>Ja. Mit großem Kälteschein (Kategorie I) prüfen wir Ihre Anlagen nach den Vorgaben der F-Gase-Verordnung und dokumentieren die Ergebnisse.</p></details>
+</div>
+</div></section>
+
+<section class="sec" id="partner"><div class="wrap">
+<p class="kicker">PARTNER WERDEN</p>
+<h2>Gemeinsam wachsen</h2>
+<p class="lead">Wir bauen ein Netz aus Vertriebs- und Installationspartnern in ganz Deutschland auf.</p>
+<div class="two">
+<div class="card"><h3>Vertriebspartner</h3><p>Sie haben Kontakte zu Handel, Gewerbe, Flotten oder Investoren? Wir liefern Standortbewertungen, Angebote und Unterlagen – Sie bringen die Kunden.</p><ul><li>Fertige Standortbewertungen für Ihre Kunden</li><li>Vertriebsunterlagen und Schulungen</li><li>Attraktive Vergütung</li></ul></div>
+<div class="card"><h3>Installationspartner</h3><p>Sie sind zertifizierter Elektrofachbetrieb? Übernehmen Sie Montage, Anschluss und Service von GridLink-Projekten in Ihrer Region.</p><ul><li>Planbare Projekte in Ihrem Umkreis</li><li>Technische Schulung am GridLink</li><li>Anmeldungen und Abrechnung kommen von uns</li></ul></div>
+</div>
+<p style="margin-top:28px"><a class="btn go" href="#kontakt" data-thema="Partner werden">Partner werden</a></p>
+</div></section>
+
+<section class="sec alt" id="kontakt"><div class="wrap split" style="align-items:flex-start">
 <div class="side" style="flex:1 1 320px">
 <h2>Sprechen wir über Ihr Projekt</h2>
-<p class="lead">Erstberatung kostenlos – telefonisch, per Mail oder vor Ort.</p>
-<p style="line-height:1.9">Emscher Energietechnik UG (haftungsbeschränkt)<br>Horster Straße 27, 45897 Gelsenkirchen<br>Telefon: <a href="tel:+491786612318">0178 661 23 18</a><br>E-Mail: <a href="mailto:info@emscher-energietechnik.de">info@emscher-energietechnik.de</a></p>
+<p class="lead">Erstberatung und Standortbewertung kostenlos – telefonisch, per Mail, per WhatsApp oder vor Ort.</p>
+<p style="line-height:1.9">Emscher Energietechnik UG (haftungsbeschränkt)<br>Horster Straße 27, 45897 Gelsenkirchen<br>Telefon: <a href="tel:+491786612318">0178 661 23 18</a><br>WhatsApp: <a href="https://wa.me/491786612318" target="_blank" rel="noopener">Nachricht schreiben</a><br>E-Mail: <a href="mailto:info@emscher-energietechnik.de">info@emscher-energietechnik.de</a></p>
 </div>
-<form class="form" id="kontaktform" action="#" method="post" novalidate>
+<form class="form" id="kontaktform" action="anfrage.php" method="post" novalidate>
 <input type="hidden" name="lang" value="de">
 <label class="hp" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 <div class="row">
@@ -87,18 +171,21 @@
 <label>E-Mail<input type="email" name="email" required autocomplete="email"></label>
 <label>Telefon<input type="tel" name="telefon" autocomplete="tel"></label>
 </div>
-<label>Worum geht es?<select name="thema"><option>Schnellladen / öffentlicher Ladepunkt</option><option>Wärmepumpe / elephantOne</option><option>Kälte &amp; Klima</option><option>PV &amp; Speicher</option><option>Rundum-sorglos-Paket</option><option>Wartungsvertrag</option></select></label>
-<label>Nachricht<textarea name="nachricht" rows="5" required></textarea></label>
+<label>Standort (Adresse, optional)<input type="text" name="standort" autocomplete="street-address"></label>
+<label>Worum geht es?<select name="thema"><option>Kostenlose Standortbewertung</option><option>Schnellladen / öffentlicher Ladepunkt</option><option>Standortanalyse (490 € netto)</option><option>Betreibermodell / Fläche bereitstellen</option><option>Wärmepumpe / elephantOne</option><option>Kälte &amp; Klima</option><option>PV &amp; Speicher</option><option>Rundum-sorglos-Paket</option><option>Wartungsvertrag</option><option>GridLink live erleben (Vorführung)</option><option>Partner werden</option></select></label>
+<label>Nachricht<textarea name="nachricht" rows="6" required></textarea></label>
 <label class="chk"><input type="checkbox" name="dsgvo" value="1" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage einverstanden.</span></label>
 <div><button class="btn go" type="submit">Anfrage senden</button></div>
+<div id="fmsg" aria-live="polite"></div>
 </form>
 </div></section>
 </main>
-<script src="kontakt.js"></script>
 <footer><div class="wrap">
-<span>© 2026 Emscher Energietechnik UG (haftungsbeschränkt) · Gelsenkirchen</span>
-<nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+<span>© 2026 Emscher Energietechnik UG (haftungsbeschränkt) · Horster Straße 27, 45897 Gelsenkirchen · <a href="tel:+491786612318">0178 661 23 18</a></span>
+<nav aria-label="Rechtliches"><a href="standort-check.html">Standort-Check</a><a href="index.html#partner">Partner werden</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
 </div></footer>
-<script src="rechner.js" defer></script>
+<nav class="mbar" aria-label="Schnellkontakt"><a href="tel:+491786612318">Anrufen</a><a href="https://wa.me/491786612318" target="_blank" rel="noopener">WhatsApp</a><a class="go" href="index.html#kontakt">Anfrage</a></nav>
+<script src="site.js" defer></script>
+<script src="kontakt.js" defer></script>
 </body>
 </html>
