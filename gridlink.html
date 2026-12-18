@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XCharge GridLink & Ertragsrechner – Emscher Energietechnik</title>
+<meta name="description" content="Schnellladen mit integriertem Batteriespeicher: XCharge GridLink. Mit Ertragsrechner für öffentliche Ladepunkte inklusive THG-Quote.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo.svg" alt="" width="44" height="44"><span><b>Emscher</b><small>ENERGIETECHNIK</small></span></a>
+<nav class="main" aria-label="Hauptnavigation">
+<a href="index.html#leistungen">Leistungen</a>
+<a href="gridlink.html" aria-current="page">GridLink &amp; Ertragsrechner</a>
+<a href="index.html#pakete">Rundum-sorglos</a>
+<a href="index.html#service">Service</a>
+<a href="index.html#ueber">Über uns</a>
+<a class="btn" href="index.html#kontakt">Beratung anfragen</a>
+<span class="lang"><b>DE</b> | <a href="en.html" hreflang="en" lang="en">EN</a></span>
+</nav>
+</div></header>
+<main id="inhalt">
+
+<section class="hero"><div class="wrap">
+<div class="txt">
+<p class="kicker">XCHARGE GRIDLINK</p>
+<h1>Schnellladen,<br><em>wo das Netz nicht reicht.</em></h1>
+<p class="lead">Der GridLink ist ein DC-Schnelllader mit integriertem Batteriespeicher. Der Speicher lädt sich langsam aus dem vorhandenen Anschluss oder aus Ihrer Solaranlage und gibt die Energie mit voller Leistung ans Fahrzeug ab.</p>
+<div class="cta"><a class="btn go" href="#rechner">Ertrag berechnen</a><a class="btn ghost light" href="index.html#kontakt">Standort prüfen lassen</a></div>
+</div>
+<div class="pic"><div class="ph brand"><img src="logo.svg" alt="Emscher Energietechnik" style="width:70%;max-width:260px;height:auto"></div></div>
+</div></section>
+
+<section class="sec"><div class="wrap split" style="align-items:flex-start">
+<div class="main">
+<h2>Warum GridLink?</h2>
+<div class="grid" style="margin-top:28px">
+<div class="card"><h3>Kein teurer Netzausbau</h3><p>Der Speicher puffert die Ladeleistung. In vielen Fällen reicht der bestehende Anschluss – ohne neuen Trafo und lange Wartezeiten beim Netzbetreiber.</p></div>
+<div class="card"><h3>Solarstrom direkt ins Auto</h3><p>Photovoltaik wird per DC direkt an den GridLink angeschlossen und lädt Speicher und Fahrzeuge – ganz ohne eigenen Wechselrichter.</p></div>
+<div class="card"><h3>Bereit für öffentliches Laden</h3><p>Eichrechtszertifizierte Messung, Bezahlterminal und Roaming – damit Sie an jeder Kilowattstunde und an der THG-Quote verdienen.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+<h2>Technik im Überblick</h2>
+<p class="lead">Die genaue Ausstattung richtet sich nach Modell und Standort – wir stellen sie mit Ihnen zusammen.</p>
+<div class="tblwrap"><table class="specs">
+<tr><th>Ladeleistung</th><td>bis 194 kW DC je nach Modell, CCS</td></tr>
+<tr><th>Batteriespeicher</th><td>215 kWh oder 430 kWh</td></tr>
+<tr><th>Netzanschluss</th><td>Betrieb an vorhandenem Anschluss möglich, der Speicher gleicht Lastspitzen aus</td></tr>
+<tr><th>Photovoltaik</th><td>integrierter DC-Eingang für Solarmodule</td></tr>
+<tr><th>Abrechnung</th><td>eichrechtszertifiziert, Kartenterminal, Ad-hoc-Laden und Roaming</td></tr>
+<tr><th>Service</th><td>Installation, Anmeldungen, Wartung und Hotline aus einer Hand</td></tr>
+</table></div>
+</div></section>
+
+<section class="sec" id="rechner-sec"><div class="wrap">
+<p class="kicker">ERTRAGSRECHNER</p>
+<h2>Was bringt ein öffentlicher Ladepunkt an Ihrem Standort?</h2>
+<p class="lead">Tragen Sie Ihre Werte ein. Der Rechner zeigt Ladeerlöse, THG-Quote, Kosten und wann sich die Investition bezahlt macht.</p>
+<div class="calc" id="rechner">
+<div class="in">
+<fieldset><legend>Standort und Nutzung</legend><div class="f">
+<label>Anzahl Ladepunkte<span class="unit"><input id="lp" type="number" inputmode="decimal" min="0" step="1" value="2"><em>Stück</em></span></label>
+<label>Ladeleistung je Ladepunkt<span class="unit"><input id="kw" type="number" inputmode="decimal" min="0" step="1" value="150"><em>kW</em></span></label>
+<label>Ladevorgänge je Ladepunkt und Tag<span class="unit"><input id="vg" type="number" inputmode="decimal" min="0" step="0.5" value="6"><em>pro Tag</em></span><span class="hint">Im ersten Jahr</span></label>
+<label>Geladene Energie je Vorgang<span class="unit"><input id="kwhv" type="number" inputmode="decimal" min="0" step="1" value="30"><em>kWh</em></span></label>
+<label>Betriebstage pro Jahr<span class="unit"><input id="tage" type="number" inputmode="decimal" min="0" step="1" value="360"><em>Tage</em></span></label>
+<label>Wachstum der Ladevorgänge<span class="unit"><input id="wachs" type="number" inputmode="decimal" min="0" step="1" value="10"><em>% pro Jahr</em></span></label>
+</div></fieldset>
+<fieldset><legend>Preise</legend><div class="f">
+<label>Verkaufspreis an Kunden<span class="unit"><input id="vk" type="number" inputmode="decimal" min="0" step="0.01" value="0.59"><em>€/kWh brutto</em></span></label>
+<label>Strombezug<span class="unit"><input id="bezug" type="number" inputmode="decimal" min="0" step="0.01" value="0.22"><em>€/kWh netto</em></span></label>
+<label>THG-Erlös für Ladestrom<span class="unit"><input id="thg" type="number" inputmode="decimal" min="0" step="0.005" value="0.08"><em>€/kWh</em></span><span class="hint" id="thgStand">Beispielwert – aktuelle Preise: <a href="https://www.thgaktuell.de/ladestrom" target="_blank" rel="noopener">thgaktuell.de/ladestrom</a></span></label>
+<label>Ladeverluste<span class="unit"><input id="verl" type="number" inputmode="decimal" min="0" step="0.5" value="5"><em>%</em></span></label>
+</div></fieldset>
+<fieldset><legend>Kosten und Investition</legend><div class="f">
+<label>Abrechnung und Roaming<span class="unit"><input id="geb" type="number" inputmode="decimal" min="0" step="0.5" value="10"><em>% vom Erlös</em></span></label>
+<label>Laufende Kosten pro Jahr<span class="unit"><input id="fix" type="number" inputmode="decimal" min="0" step="100" value="2500"><em>€ netto</em></span><span class="hint">Wartung, Backend, Mobilfunk, Versicherung</span></label>
+<label>Investition gesamt<span class="unit"><input id="inv" type="number" inputmode="decimal" min="0" step="1000" placeholder="z. B. Angebotspreis"><em>€ netto</em></span></label>
+<label>Förderung<span class="unit"><input id="foe" type="number" inputmode="decimal" min="0" step="500" value="0"><em>€</em></span></label>
+</div></fieldset>
+</div>
+<aside class="out" aria-live="polite"><div class="panel">
+<h3>Gewinn im ersten Jahr</h3>
+<div class="big" id="gewinn">–</div>
+<p class="sub">vor Steuern und Finanzierung</p>
+<div class="flow" id="flow"></div>
+<div class="kpis">
+<div class="kpi"><b id="kwhJahr">–</b><span>kWh geladen pro Jahr</span></div>
+<div class="kpi"><b id="ausl">–</b><span>Auslastung der Ladeleistung</span></div>
+<div class="kpi"><b id="amort">–</b><span>bis die Investition bezahlt ist</span></div>
+<div class="kpi"><b id="sum10">–</b><span>Gewinn über 10 Jahre</span></div>
+</div>
+<div class="warn" id="warn" hidden></div>
+</div></aside>
+</div>
+<p class="legal">Unverbindliche Prognose. Tatsächliche Erlöse hängen von Standort, Nutzung, Strompreisen und der Entwicklung der THG-Quote ab. Ihre Eingaben werden nur in Ihrem Browser berechnet und nicht übertragen.</p>
+<div class="band"><div style="flex:1 1 420px;min-width:0"><h3>Genaue Zahlen für Ihren Standort?</h3><p>Wir erstellen Ihnen eine Standortanalyse mit belastbarer Ertragsprognose.</p></div><a class="btn go" href="index.html#kontakt">Standortanalyse anfragen</a></div>
+</div></section>
+<section class="sec" id="pakete"><div class="wrap">
+<h2>Rundum sorglos zum öffentlichen Ladepunkt</h2>
+<p class="lead">Sie stellen den Platz, wir kümmern uns um den Rest: Technik, Anmeldungen bei Netzbetreiber und Behörden, Bezahlsystem, THG-Quote und Service.</p>
+<div class="grid"><div class="card paket"><h3 style="font-size:24px;font-weight:800">Start</h3><p>Für Betreiber, die den Betrieb selbst organisieren.</p><ul><li>Standortanalyse mit Ertragsprognose</li><li>Lieferung und Installation des GridLink</li><li>Anmeldung beim Netzbetreiber</li><li>Registrierung des Speichers im Marktstammdatenregister</li><li>Anzeige bei der Bundesnetzagentur</li></ul><p class="preis">Preis auf Anfrage</p></div><div class="card paket hl"><h3 style="font-size:24px;font-weight:800">Komplett</h3><p>Alles aus Start, dazu alles für den öffentlichen Ladebetrieb.</p><ul><li>EVSE-IDs und Betreiberkennung</li><li>Backend, Roaming und Ad-hoc-Bezahlseite</li><li>Kartenterminal und Preisaushang nach AFIR</li><li>Datenmeldung an die Mobilithek</li><li>Vermittlung der THG-Quote für Ihren Ladestrom</li></ul><p class="preis">Preis auf Anfrage</p></div><div class="card paket"><h3 style="font-size:24px;font-weight:800">Sorglos</h3><p>Alles aus Komplett, dazu laufende Betreuung.</p><ul><li>Wartungsvertrag mit regelmäßiger Prüfung</li><li>Fernüberwachung und Störungshotline</li><li>Jährliche THG-Abwicklung und Ertragsbericht</li><li>Anpassung an neue gesetzliche Vorgaben</li><li>Auf Wunsch: Betreibermodell ohne eigene Investition</li></ul><p class="preis">Preis auf Anfrage</p></div></div>
+<p style="margin-top:28px"><a class="btn go" href="#kontakt">Paket anfragen</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Emscher Energietechnik UG (haftungsbeschränkt) · Gelsenkirchen</span>
+<nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+</div></footer>
+<script src="rechner.js" defer></script>
+</body>
+</html>
